@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Public Grievance Portal - Lead Dashboard</title>
+<link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header>
+  <h1>📝 Public Grievance Dashboard</h1>
+  <p>Government Complaint Management System</p>
+</header>
+
+<section class="form-section">
+  <h2>Submit New Complaint</h2>
+  <form id="leadForm">
+    <input type="text" name="Name" placeholder="Full Name" required>
+    <input type="tel" name="Phone" placeholder="Phone Number" required>
+    <input type="email" name="Email" placeholder="Email Address" required>
+    <input type="text" name="Problem" placeholder="Problem Description" required>
+    <input type="text" name="Problem Dept" placeholder="Department" required>
+    <select name="Call Status" required>
+      <option value="">Select Status</option>
+      <option>Pending</option>
+      <option>In Progress</option>
+      <option>Resolved</option>
+    </select>
+    <button type="submit">Submit Complaint</button>
+  </form>
+</section>
+
+<section class="table-section">
+  <h2>All Complaints</h2>
+  <table id="dataTable">
+    <thead>
+      <tr>
+        <th>Timestamp</th>
+        <th>Name</th>
+        <th>Phone</th>
+        <th>Email</th>
+        <th>Problem</th>
+        <th>Department</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<script src="scripts/main.js"></script>
+</body>
+</html>
